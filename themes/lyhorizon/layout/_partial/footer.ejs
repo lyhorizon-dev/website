@@ -1,0 +1,24 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo footer-logo" href="<%- url_for('/') %>">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text"><%= theme.logo_text || config.title %></span>
+      </a>
+      <p class="footer-tagline"><%= theme.footer_tagline %></p>
+    </div>
+    <div class="footer-links">
+      <h3>Company</h3>
+      <a href="<%- url_for('/about/') %>">About</a>
+      <a href="<%- url_for('/products/') %>">Products</a>
+      <a href="<%- url_for('/contact/') %>">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h3>Legal</h3>
+      <a href="<%- url_for('/privacy/') %>">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <%= new Date().getFullYear() %> <%= config.title %>. All rights reserved.</p>
+  </div>
+</footer>

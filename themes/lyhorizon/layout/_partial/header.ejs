@@ -1,0 +1,20 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="<%- url_for('/') %>">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span class="logo-text"><%= theme.logo_text || config.title %></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" aria-label="Primary">
+      <% (theme.nav || []).forEach(function(item) { %>
+        <% const isHome = item.path === '/' && (page.__index || page.path === 'index.html' || page.path === ''); %>
+        <% const isSection = item.path !== '/' && (page.path || '').indexOf(item.path.replace(/^\//, '').replace(/\/$/, '')) === 0; %>
+        <% const active = isHome || isSection; %>
+        <a href="<%- url_for(item.path) %>" class="nav-link<%= active ? ' is-active' : '' %>"><%= item.label %></a>
+      <% }); %>
+    </nav>
+  </div>
+</header>

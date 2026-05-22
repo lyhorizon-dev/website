@@ -1,0 +1,19 @@
+# LyHorizon theme settings
+
+logo_text: LyHorizon
+
+nav:
+  - label: Home
+    path: /
+  - label: About
+    path: /about/
+  - label: Products
+    path: /products/
+  - label: Contact
+    path: /contact/
+
+contact_email: dev@lyhorizon.com
+
+social: {}
+
+footer_tagline: Building health technology with care.
