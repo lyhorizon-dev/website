@@ -36,3 +36,11 @@ Static files are generated in `public/`.
 - Page content: `source/`
 
 Update `url` in `_config.yml` when deploying to production.
+
+## Deploy (GitHub Pages)
+
+Pushes to `main` run `.github/workflows/pages.yml` (build Hexo → deploy `public/`).
+
+1. Repo **Settings → Pages → Build and deployment**: set **Source** to **GitHub Actions**
+2. **Custom domain**: `lyhorizon.com` (CNAME file included in build output)
+3. Aliyun DNS: 4× A records for `@` → GitHub Pages IPs; optional CNAME `www` → `lyhorizon-dev.github.io`
