@@ -40,6 +40,12 @@ LyHorizon builds products that help people monitor wellness with clarity and con
     Lullbeat is a wellness tool and is <strong>not</strong> a medical device. It does not diagnose conditions,
     replace clinical fetal monitoring, or provide emergency care. Always consult your healthcare provider for medical advice.
   </p>
+
+  <p class="product-legal">
+    <a href="/privacy/lullbeat/">Privacy Policy</a>
+    ·
+    <a href="/terms/lullbeat/">Terms of Use</a>
+  </p>
 </div>
 
 ## Coming soon
